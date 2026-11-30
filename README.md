@@ -4,30 +4,31 @@ CS3244 Machine Learning · Project Group 16 (PG-16)
 
 This project predicts whether a credit card applicant will become a bad customer, defined as falling 60 or more days past due within the first 12 months on book, using only information available at the time of application. We trained ten models, evaluated them under a single protocol and selected one with a rule fixed in advance.
 
-The submitted notebook already contains all outputs. To read the results without running any code, open `CreditWise.html` in a web browser.
+The executed notebook in `results/` already contains all outputs. To read the results without running any code, open `results/CreditWise.ipynb` on GitHub, or download `results/CreditWise.html` and open it in a web browser.
 
-## Submission contents
+## Repository contents
 
 | File | Description |
 |---|---|
-| `PG-16.mp4` | Presentation video (15 minutes or less) |
-| `CreditWise.ipynb` | Project notebook with all outputs: code, results, discussion and references |
-| `CreditWise.html` | The same notebook exported as a web page |
+| `credit_approval.ipynb` | Project notebook (code, discussion and references) without outputs; run this one |
+| `results/CreditWise.ipynb` | The same notebook from our final run, with all outputs |
+| `results/CreditWise.html` | The executed notebook exported as a web page |
 | `requirements.txt` | Exact package versions used for the final run |
-| `README.pdf` | This document |
-| `Statement_of_Independent_Work.pdf` | Declaration of original work and acknowledgements |
+| `README.md` | This document |
+
+The presentation video and the statement of independent work were submitted separately and are not included here.
 
 ## Running the notebook
 
 **Requirements:** Python 3.12 and an internet connection, as the notebook downloads the dataset itself. We tested it on macOS with an Apple M2 Pro (10 cores).
 
-From the folder that contains the notebook, run:
+From the repository folder, run:
 
 ```bash
 python3.12 -m venv .venv          # Windows: py -3.12 -m venv .venv
 source .venv/bin/activate         # Windows: .venv\Scripts\activate
 pip install -r requirements.txt notebook
-jupyter notebook CreditWise.ipynb
+jupyter notebook credit_approval.ipynb
 ```
 
 In Jupyter, select **Kernel → Restart Kernel and Run All Cells**. Alternatively, open the notebook in VS Code, choose the `.venv` kernel and select **Run All**.
